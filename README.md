@@ -8,7 +8,7 @@
 
 Long-term memory for AI agents: how agents store, consolidate, retrieve and forget knowledge, procedures and experience across sessions.
 
-<sub>179 entries · 131 papers · 28 tools · 15 articles · 5 related lists</sub>
+<sub>181 entries · 133 papers · 28 tools · 15 articles · 5 related lists</sub>
 
 </div>
 
@@ -22,7 +22,7 @@ Memory is the layer that turns a stateless model into an agent that accumulates 
 - [The landscape at a glance](#the-landscape-at-a-glance)
 - [Surveys & SoKs](#surveys--soks) (12)
 - [Foundations & position papers](#foundations--position-papers) (9)
-- [Memory systems & architectures](#memory-systems--architectures) (15)
+- [Memory systems & architectures](#memory-systems--architectures) (17)
 - [Graph, temporal & structured memory](#graph-temporal--structured-memory) (14)
 - [Consolidation, forgetting & pruning](#consolidation-forgetting--pruning) (12)
 - [Procedural memory, skills & experience](#procedural-memory-skills--experience) (20)
@@ -113,6 +113,8 @@ End-to-end memory layers, runtimes and stores.
 - [Rethinking Memory as Continuously Evolving Connectivity (2026)](https://arxiv.org/abs/2605.28773) - FluxMem: treats memory as continuously evolving connectivity rather than a static store with fixed retrieval.
 - [MemForest: An Efficient Agent Memory System with Hierarchical Temporal Indexing (2026)](https://arxiv.org/abs/2605.23986) - Parallel, write-efficient extraction with hierarchical temporal indexing for low-latency updates.
 - [Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents (2026)](https://arxiv.org/abs/2607.13591) - Learns when to retrieve, retrieve again or reuse a plan instead of applying one fixed memory heuristic.
+- [Leto: Utility-Centric Agent Memory (2026)](https://arxiv.org/abs/2611.33005) - Predicts whether retained context will improve a future response and revises utility from outcomes instead of retrieving only by similarity.
+- [RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents (2026)](https://arxiv.org/abs/2609.23466) - Compiles each session into fixed-size latent memory, recursively consolidates it across sessions, and decodes it into LoRA updates for a frozen language model without history replay. [Code](https://github.com/Quark-Medical/RPMem)
 
 ## Graph, temporal & structured memory
 
