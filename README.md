@@ -8,7 +8,7 @@
 
 Long-term memory for AI agents: how agents store, consolidate, retrieve and forget knowledge, procedures and experience across sessions.
 
-<sub>179 entries · 131 papers · 28 tools · 15 articles · 5 related lists</sub>
+<sub>180 entries · 132 papers · 28 tools · 15 articles · 5 related lists</sub>
 
 </div>
 
@@ -27,7 +27,7 @@ Memory is the layer that turns a stateless model into an agent that accumulates 
 - [Consolidation, forgetting & pruning](#consolidation-forgetting--pruning) (12)
 - [Procedural memory, skills & experience](#procedural-memory-skills--experience) (20)
 - [Control, triggering & self-evolution](#control-triggering--self-evolution) (10)
-- [Trust, governance & security](#trust-governance--security) (7)
+- [Trust, governance & security](#trust-governance--security) (8)
 - [Benchmarks: memory & long-horizon evaluation](#benchmarks-memory--long-horizon-evaluation) (16)
 - [Benchmarks: skills & procedural memory](#benchmarks-skills--procedural-memory) (11)
 - [Retrieval & context engineering](#retrieval--context-engineering) (5)
@@ -195,6 +195,7 @@ When to remember, when to recall and when to change the memory policy.
 Provenance, authority, poisoning, privacy and safe consolidation.
 
 - [When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary (2026)](https://arxiv.org/abs/2608.01679) - Benchmark for authority collapse: consolidated memory later consumed as instruction rather than testimony.
+- [Agent Memory Is a Surface for Endogenous Authorization Laundering (2026)](https://arxiv.org/abs/2609.01836) - Tests whether agents preserve changing permissions in persistent memory and whether an incorrect record leads to an unauthorized tool call. [Code](https://github.com/tommasocerruti/eal-bench)
 - [Governing Evolving Memory in LLM Agents: Risks, Mechanisms, and the Stability and Safety Governed Memory (SSGM) Framework (2026)](https://arxiv.org/abs/2603.11768) - Governance framework for semantic drift, privacy and stability in evolving memory.
 - [TRUSTMEM: Learning Trustworthy Memory Consolidation for LLM Agents with Long-Term Memory (2026)](https://arxiv.org/abs/2606.25161) - Learns trustworthy write/revise/delete operations and guards against omission and hallucinated consolidation.
 - [MemSecBench: Tracking Agent Memory Poisoning from Persistence to Consequence and Repair (2026)](https://arxiv.org/abs/2607.27080) - Tracks memory poisoning from persistence through consequence to repair.
