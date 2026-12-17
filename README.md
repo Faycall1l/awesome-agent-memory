@@ -8,7 +8,7 @@
 
 Long-term memory for AI agents: how agents store, consolidate, retrieve and forget knowledge, procedures and experience across sessions.
 
-<sub>180 entries · 132 papers · 28 tools · 15 articles · 5 related lists</sub>
+<sub>181 entries · 132 papers · 29 tools · 15 articles · 5 related lists</sub>
 
 </div>
 
@@ -31,7 +31,7 @@ Memory is the layer that turns a stateless model into an agent that accumulates 
 - [Benchmarks: memory & long-horizon evaluation](#benchmarks-memory--long-horizon-evaluation) (16)
 - [Benchmarks: skills & procedural memory](#benchmarks-skills--procedural-memory) (11)
 - [Retrieval & context engineering](#retrieval--context-engineering) (5)
-- [Frameworks, libraries & tools](#frameworks-libraries--tools) (28)
+- [Frameworks, libraries & tools](#frameworks-libraries--tools) (29)
 - [Articles, blogs & talks](#articles-blogs--talks) (15)
 - [Related lists & communities](#related-lists--communities) (5)
 - [How to use this list](#how-to-use-this-list)
@@ -273,6 +273,7 @@ Open-source software you can run today.
 - [MemU](https://github.com/NevaMind-AI/memU) - Memory framework for proactive, long-running agents.
 - [OpenMemory](https://github.com/mem0ai/openmemory) - Self-hosted local memory service for MCP-compatible agents.
 - [MCP Memory Server](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Reference MCP server implementing knowledge-graph memory (entities, relations, observations).
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted shared memory for coding agents over MCP: lessons that name a function or file are linked to a code index and flagged moved, changed or missing when that code changes. [Docs](https://loom.clickhouse.com/docs)
 
 ### Graph & retrieval engines
 
