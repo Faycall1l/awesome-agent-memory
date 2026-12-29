@@ -8,7 +8,7 @@
 
 Long-term memory for AI agents: how agents store, consolidate, retrieve and forget knowledge, procedures and experience across sessions.
 
-<sub>181 entries · 132 papers · 29 tools · 15 articles · 5 related lists</sub>
+<sub>182 entries · 133 papers · 29 tools · 15 articles · 5 related lists</sub>
 
 </div>
 
@@ -27,7 +27,7 @@ Memory is the layer that turns a stateless model into an agent that accumulates 
 - [Consolidation, forgetting & pruning](#consolidation-forgetting--pruning) (12)
 - [Procedural memory, skills & experience](#procedural-memory-skills--experience) (20)
 - [Control, triggering & self-evolution](#control-triggering--self-evolution) (10)
-- [Trust, governance & security](#trust-governance--security) (8)
+- [Trust, governance & security](#trust-governance--security) (9)
 - [Benchmarks: memory & long-horizon evaluation](#benchmarks-memory--long-horizon-evaluation) (16)
 - [Benchmarks: skills & procedural memory](#benchmarks-skills--procedural-memory) (11)
 - [Retrieval & context engineering](#retrieval--context-engineering) (5)
@@ -202,6 +202,7 @@ Provenance, authority, poisoning, privacy and safe consolidation.
 - [MRMMIA: Membership Inference Attacks on Memory in Chat Agents (2026)](https://arxiv.org/abs/2605.27825) - Membership-inference attacks against chat-agent memory, with privacy implications.
 - [AECG: Asymmetric Experience Consolidation and Governance In Multi-Agent Systems (2026)](https://arxiv.org/abs/2610.05176) - Asymmetric consolidation and governance to stop polluted procedures spreading in multi-agent systems.
 - [Can Benign Skills Induce Misaligned Behavior in LLM Agents? (2026)](https://arxiv.org/abs/2611.04299) - Shows that benign skills can compose into harmful capabilities; argues for skill-level safety evaluation.
+- [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents (2026)](https://arxiv.org/abs/2612.07857) - Shows six generations of self-learning multiply policy-denied cross-context releases 1.7–3.2× with no attacker, and tests policy-key confinement by role, purpose and consent. [Code](https://github.com/yagobski/EvoPrivacy)
 
 ## Benchmarks: memory & long-horizon evaluation
 
