@@ -203,6 +203,7 @@ Provenance, authority, poisoning, privacy and safe consolidation.
 - [AECG: Asymmetric Experience Consolidation and Governance In Multi-Agent Systems (2026)](https://arxiv.org/abs/2610.05176) - Asymmetric consolidation and governance to stop polluted procedures spreading in multi-agent systems.
 - [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction (2026)](https://arxiv.org/abs/2611.10439) - MixUA: distils user-agent trajectories into lessons and files each one under a pair, user, agent or global scope by who benefits and what it may disclose, with privacy probes that check for leaks.
 - [Can Benign Skills Induce Misaligned Behavior in LLM Agents? (2026)](https://arxiv.org/abs/2611.04299) - Shows that benign skills can compose into harmful capabilities; argues for skill-level safety evaluation.
+- [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents (2026)](https://arxiv.org/abs/2612.07857) - Shows six generations of self-learning multiply policy-denied cross-context releases 1.7–3.2× with no attacker, and tests policy-key confinement by role, purpose and consent. [Code](https://github.com/yagobski/EvoPrivacy)
 
 ## Benchmarks: memory & long-horizon evaluation
 
